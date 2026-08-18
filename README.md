@@ -40,8 +40,7 @@ independent numbers against each other:
 
 | Measurement | Value |
 |---|---|
-| Hand calculation (formula, S=output_length) | 25.32 MB |
-| Ground truth — direct inspection of the cache tensors | 25.31 MB |
+| Hand calculation (formula, S=output_length) | 25.34 MB |
 | Ground truth — direct inspection of the cache tensors | 25.31 MB |
 | Peak GPU memory during generation (`torch.cuda.max_memory_allocated`) | 48.10 MB |
 
@@ -89,7 +88,7 @@ for layer in past_key_values.layers:
 
 ## Files
 
-- `kv_cache_calc.py` — the calculation formula
+- `KV_cache_calculation.py` — the calculation formula
 - `verify_on_gpu.ipynb` — Colab notebook: model load, generation, peak
   GPU-memory measurement, and direct cache-tensor inspection, run
   end-to-end with output cells intact.
@@ -100,5 +99,5 @@ for layer in past_key_values.layers:
 2. Accept the Llama 3.2 license on HuggingFace and set an access token.
 3. Run all the cells in the notebook.
 4. Compare the printed direct-measurement number against
-   `kv_cache_calc.py`'s output for the same sequence length — they should
+   `KV_cache_calculation.py`'s output for the same sequence length — they should
    match to well within 5%.
