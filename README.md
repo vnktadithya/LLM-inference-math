@@ -40,7 +40,8 @@ independent numbers against each other:
 
 | Measurement | Value |
 |---|---|
-| Hand calculation (formula, S=output_length) | 25.34 MB |
+| Hand calculation using raw output length (S=811 — wrong) | 25.34 MB |
+| Hand calculation using actual cache length (S=810 — correct) | 25.31 MB |
 | Ground truth — direct inspection of the cache tensors | 25.31 MB |
 | Peak GPU memory during generation (`torch.cuda.max_memory_allocated`) | 48.10 MB |
 
