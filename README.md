@@ -96,7 +96,7 @@ for layer in past_key_values.layers:
 
 ## Reproducing
 
-1. Open `verify_on_gpu.ipynb` in Colab, set the runtime to a T4 GPU.
+1. Open `verify_on_GPU.ipynb` in Colab, set the runtime to a T4 GPU.
 2. Accept the Llama 3.2 license on HuggingFace and set an access token.
 3. Run all the cells in the notebook.
 4. Compare the printed direct-measurement number against
