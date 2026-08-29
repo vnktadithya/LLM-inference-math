@@ -90,7 +90,7 @@ for layer in past_key_values.layers:
 ## Files
 
 - `KV_cache_calculation.py` — the calculation formula
-- `verify_on_gpu.ipynb` — Colab notebook: model load, generation, peak
+- `verify_on_GPU.ipynb` — Colab notebook: model load, generation, peak
   GPU-memory measurement, and direct cache-tensor inspection, run
   end-to-end with output cells intact.
 
